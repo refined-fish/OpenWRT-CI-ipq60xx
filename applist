@@ -22,8 +22,8 @@ luci-app-nikki
 luci-app-wechatpush
 luci-app-wifihistory
 luci-app-wifischedule
-#luci-app-snmpd
 luci-app-ruijie-auth
+#luci-app-snmpd
 
 # 软件包
 nano
@@ -31,5 +31,5 @@ coremark
 htop
 unzip
 7z
-sqm-scripts-nss
+msmtp
 openssl-util

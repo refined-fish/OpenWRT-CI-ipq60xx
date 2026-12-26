@@ -11,3 +11,5 @@ openwrt-firmware-*.tar.zst
 /docs/superpowers/
 /.gh-*/
 /.tmp/
+/scripts/__pycache__/
+*.py[cod]

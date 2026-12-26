@@ -1,6 +1,6 @@
 source:
   repo: "https://github.com/VIKINGYFY/immortalwrt"
-  branch: "main"
+  branch: "owrt"
 
 target:
   arch: "qualcommax"
@@ -14,10 +14,7 @@ feeds:
   - name: nikki
     url: https://github.com/nikkinikki-org/OpenWrt-nikki
     branch: main
-  - name: sqm_nss
-    url: https://github.com/rickkdotnet/sqm-scripts-nss
-    branch: main
-  - name: ruijie-auth
+  - name: ruijie_auth
     url: https://github.com/refined-fish/luci-app-ruijie-auth
     branch: main
 
@@ -35,7 +32,6 @@ image:
     - squashfs
   initramfs: false
   recovery: false
-  #rootfs_size_mb: "512"
 
 output:
   artifact: true # 是否上传构建产物
