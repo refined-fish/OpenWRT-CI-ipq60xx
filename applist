@@ -13,7 +13,7 @@ luci-app-diskman
 luci-app-easytier
 luci-app-filemanager
 luci-app-samba4
-luci-app-sqm
+#luci-app-sqm
 luci-app-timewol
 luci-app-wol
 luci-app-ttyd
